@@ -1,16 +1,16 @@
-#05.Kafka
+# 05.Kafka
 
-##05.01. Kafka Topics
+## 05.01. Kafka Topics
 Kafka Topics is a tail of traces. Kafka Topics UI can be accessible at https://topics-ui.external.test/.
 
-![Screenshot](/img/05-Kafka-Topics.png)
+![Screenshot](img/05-Kafka-Topics.png?raw=true "Kafka Topics UI")
 
-##05.02. Kafka Connect
+## 05.02. Kafka Connect
 
 Kafka Connect is a sink service that extracts items from the queue and performs processes. It extracts traces from the traces topic and saves them in minio.
 Kafka Topics UI can be accessible at https://connect-ui.external.test/.
 
-![Screenshot](/img/05-Kafka-Connect.png)
+![Screenshot](img/05-Kafka-Connect.png?raw=true  "Kafka Connect UI")
 
 The configuration of Kafka connect can be found at https://github.com/e-ucm/simva-infra/blob/master/docker-stacks/config/kafka/connect/simva-sink-template.json.
 
